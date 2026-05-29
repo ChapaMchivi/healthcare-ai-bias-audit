@@ -1,0 +1,18 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Azure & Config
+.azure/
+.env
+config.json
+
+# Data and Notebook checkpoints
+data/
+.ipynb_checkpoints/
+*.xlsx
+
+# Environment folders
+venv/
+env/
+.venv/
